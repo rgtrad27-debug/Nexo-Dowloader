@@ -1,0 +1,13 @@
+NEXO Download Android 2.0
+
+Static validation performed:
+- AndroidManifest.xml parsed as valid XML.
+- Embedded JavaScript media scanner passed Node.js syntax check.
+- Kotlin files passed parser-only scan (no Kotlin parser diagnostics).
+- Required downloader feature markers checked (HTTP Range, pause, resume, cancel).
+
+Not performed:
+- Gradle assembleDebug / APK generation: unavailable. No Gradle installation, Android SDK or android.jar exists in the environment, and DNS/network access is unavailable to fetch Gradle/SDK packages.
+- Android device/emulator tests: unavailable.
+
+Therefore this is a prepared Android Studio source project, not a compiled or device-tested APK.
